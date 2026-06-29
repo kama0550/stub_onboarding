@@ -12,6 +12,7 @@
   --bg:#e8e2d6;--bg-deep:#d9d0c0;
   --stock:#fffdf9;--stock-dim:#f5efe4;
   --ink:#182d56;--ink-bright:#2d4a82;
+  --stub-brand:#3259A2;--stub-brand-light:#3f6bb5;--stub-brand-dark:#284d8a;
   --accent:#c23d18;--accent-glow:#e07a5a;
   --text:#1a2236;--muted:#5e687c;
   --line:rgba(24,45,86,.12);--perf:rgba(24,45,86,.28);
@@ -68,17 +69,17 @@ body{
 }
 .ticket-piece{
   display:block;transform-style:preserve-3d;transition:transform .35s ease;
-  filter:drop-shadow(0 18px 28px rgba(24,45,86,.18)) drop-shadow(0 4px 8px rgba(24,45,86,.08));
+  filter:drop-shadow(0 18px 28px rgba(50,89,162,.22)) drop-shadow(0 4px 8px rgba(50,89,162,.1));
 }
 .ticket-body{
-  position:relative;background:linear-gradient(145deg,#223e72 0%,var(--ink) 42%,#152848 100%);
+  position:relative;background:linear-gradient(145deg,var(--stub-brand-light) 0%,var(--stub-brand) 48%,var(--stub-brand-dark) 100%);
   color:#fff;padding:36px 32px 28px;border-radius:14px;overflow:hidden;
 }
 .ticket-body::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background:
-    radial-gradient(circle at 15% 12%,rgba(80,120,190,.45),transparent 45%),
-    radial-gradient(circle at 88% 85%,rgba(50,80,150,.35),transparent 40%),
+    radial-gradient(circle at 15% 12%,rgba(120,160,230,.35),transparent 45%),
+    radial-gradient(circle at 88% 85%,rgba(40,77,138,.4),transparent 40%),
     url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
 }
 .ticket-body::after{
